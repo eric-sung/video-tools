@@ -78,6 +78,72 @@ export default function Home() {
             </div>
           </div>
         </div>
+
+        {/* FAQ Section */}
+        <div className="bg-gray-50 py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center">
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Frequently Asked Questions
+              </h2>
+              <p className="mt-3 max-w-2xl mx-auto text-base text-gray-500 sm:mt-4">
+                Find quick answers to common questions about our tools
+              </p>
+            </div>
+
+            <div className="mt-12">
+              <div className="space-y-4">
+                <div className="bg-white overflow-hidden shadow rounded-lg hover:shadow-md transition-shadow duration-200">
+                  <Link href="/faq/how-to-compress-videos" className="block hover:bg-gray-50 px-6 py-5 transition-colors duration-200">
+                    <div className="flex items-start justify-between">
+                      <div>
+                        <h3 className="text-lg font-medium text-indigo-600">How do I compress a video?</h3>
+                        <p className="mt-1 text-sm text-gray-500">Step-by-step guide to compressing your videos</p>
+                      </div>
+                      <svg className="h-5 w-5 text-gray-400 mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
+                      </svg>
+                    </div>
+                  </Link>
+                </div>
+
+                <div className="bg-white overflow-hidden shadow rounded-lg hover:shadow-md transition-shadow duration-200">
+                  <Link href="/faq/supported-formats" className="block hover:bg-gray-50 px-6 py-5 transition-colors duration-200">
+                    <div className="flex items-start justify-between">
+                      <div>
+                        <h3 className="text-lg font-medium text-indigo-600">What video formats are supported?</h3>
+                        <p className="mt-1 text-sm text-gray-500">Check our list of supported video formats</p>
+                      </div>
+                      <svg className="h-5 w-5 text-gray-400 mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
+                      </svg>
+                    </div>
+                  </Link>
+                </div>
+
+                <div className="bg-white overflow-hidden shadow rounded-lg hover:shadow-md transition-shadow duration-200">
+                  <Link href="/faq/privacy-concerns" className="block hover:bg-gray-50 px-6 py-5 transition-colors duration-200">
+                    <div className="flex items-start justify-between">
+                      <div>
+                        <h3 className="text-lg font-medium text-indigo-600">Is my video data secure?</h3>
+                        <p className="mt-1 text-sm text-gray-500">Learn about our privacy and security measures</p>
+                      </div>
+                      <svg className="h-5 w-5 text-gray-400 mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
+                      </svg>
+                    </div>
+                  </Link>
+                </div>
+
+                <div className="text-center mt-8">
+                  <Link href="/faq" className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                    View All Questions
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </ClientLayout>
   );

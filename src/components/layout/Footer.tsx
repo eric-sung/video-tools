@@ -27,6 +27,11 @@ export function Footer() {
               Contact
             </Link>
           </div>
+          <div className="px-5 py-2">
+            <Link href="/faq" className="text-base text-gray-500 hover:text-sky-600">
+              FAQ
+            </Link>
+          </div>
         </nav>
         <p className="mt-8 text-center text-base text-gray-500">
           &copy; {currentYear} Video Tools. All rights reserved.
