@@ -1,31 +1,31 @@
-import type { Metadata } from 'next';
 import { Plus_Jakarta_Sans } from 'next/font/google';
+import { Metadata, Viewport } from 'next';
 import './globals.css';
 import { Providers } from '@/components/Providers';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import GoogleAdSense from '@/components/ads/GoogleAdSense';
+import { siteMetadata, defaultViewport } from './metadata';
 
+// Base metadata that applies to all pages
 export const metadata: Metadata = {
-  title: 'Video Tools - Your All-in-One Video Solution',
-  description: 'Free online video tools for compression, playback, and analysis. Compress, convert, edit and enhance your videos with our easy-to-use tools. No installation required!',
-  keywords: [
-    'video tools', 'video compressor', 'video player', 'stream player', 'webcam test', 'microphone test',
-    'online video editor', 'video converter', 'compress video', 'video trimmer', 'video merger',
-    'MP4 tools', 'WebM tools', 'video optimization', 'free video tools'
-  ],
-  authors: [{ name: 'Video Tools Team' }],
-  creator: 'Video Tools',
-  publisher: 'Video Tools',
-  metadataBase: new URL('https://videotool.info'),
-  alternates: {
-    canonical: '/',
+  metadataBase: new URL(siteMetadata.siteUrl),
+  title: {
+    default: siteMetadata.title,
+    template: `%s | ${siteMetadata.siteName}`,
   },
-  viewport: {
-    width: 'device-width',
-    initialScale: 1,
-    maximumScale: 5,
+  description: siteMetadata.description,
+  authors: [{ name: siteMetadata.siteName }],
+  creator: siteMetadata.siteName,
+  publisher: siteMetadata.siteName,
+  generator: 'Next.js',
+  applicationName: siteMetadata.siteName,
+  referrer: 'origin-when-cross-origin',
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
   },
   icons: {
     icon: [
@@ -37,38 +37,6 @@ export const metadata: Metadata = {
     apple: [
       { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
     ],
-  },
-  manifest: '/site.webmanifest',
-  openGraph: {
-    title: 'Video Tools - Your All-in-One Video Solution',
-    description: 'Free online video tools for compression, playback, and analysis. No installation required!',
-    url: 'https://videotool.info',
-    siteName: 'Video Tools',
-    images: [
-      {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Video Tools - Online Video Solutions',
-      },
-    ],
-    locale: 'en_US',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Video Tools - Online Video Solutions',
-    description: 'Free online video tools for all your needs. Compress, play, convert and edit videos easily!',
-    images: [
-      {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Video Tools - Online Video Solutions',
-      },
-    ],
-    site: '@videotools',
-    creator: '@videotools',
   },
   robots: {
     index: true,
@@ -91,6 +59,11 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  ...defaultViewport,
+  themeColor: '#4f46e5',
+};
+
 const plusJakartaSans = Plus_Jakarta_Sans({ 
   subsets: ['latin'],
   variable: '--font-sans',
@@ -103,7 +76,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} font-sans`}>
+    <html lang="en" className={`${plusJakartaSans.variable} font-sans`} suppressHydrationWarning>
       <body className={`${plusJakartaSans.className} bg-gray-50 min-h-screen flex flex-col`}>
         <GoogleAnalytics />
         <GoogleAdSense />
