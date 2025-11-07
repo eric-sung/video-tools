@@ -6,7 +6,8 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import GoogleAdSense from '@/components/ads/GoogleAdSense';
-import { siteMetadata, defaultViewport } from './metadata';
+import { siteMetadata, defaultViewport, routesMetadata } from './metadata';
+import { StructuredData } from '@/components/seo/StructuredData';
 
 // Base metadata that applies to all pages
 export const metadata: Metadata = {
@@ -75,8 +76,25 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  // Define tools for structured data
+  const tools = [
+    routesMetadata['/player'],
+    routesMetadata['/stream-player'],
+    routesMetadata['/compressor'],
+    routesMetadata['/mic-test'],
+    routesMetadata['/webcam']
+  ].filter(Boolean).map(tool => ({
+    name: tool.title,
+    description: tool.description,
+    url: `${siteMetadata.siteUrl}${tool.path}`,
+    image: tool.ogImage
+  }));
+
   return (
     <html lang="en" className={`${plusJakartaSans.variable} font-sans`} suppressHydrationWarning>
+      <head>
+        <StructuredData tools={tools} />
+      </head>
       <body className={`${plusJakartaSans.className} bg-gray-50 min-h-screen flex flex-col`}>
         <GoogleAnalytics />
         <GoogleAdSense />
