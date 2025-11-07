@@ -4,6 +4,8 @@ import './globals.css';
 import { Providers } from '@/components/Providers';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
+import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
+import GoogleAdSense from '@/components/ads/GoogleAdSense';
 
 export const metadata: Metadata = {
   title: 'Video Tools - Your All-in-One Video Solution',
@@ -50,6 +52,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${plusJakartaSans.variable} font-sans`}>
       <body className={`${plusJakartaSans.className} bg-gray-50 min-h-screen flex flex-col`}>
+        <GoogleAnalytics />
+        <GoogleAdSense />
         <Providers>
           <Header />
           <main className="flex-grow">
