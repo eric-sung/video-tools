@@ -55,19 +55,23 @@ export default function Home() {
 
         <div className="bg-gray-50 py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {tools.map((tool) => (
                 <Link
                   key={tool.name}
                   href={tool.href}
-                  className="bg-white overflow-hidden shadow rounded-lg hover:shadow-lg transition-shadow duration-300"
+                  className="group bg-white overflow-hidden shadow-md hover:shadow-xl rounded-xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col"
                 >
-                  <div className="px-4 py-5 sm:p-6 text-center">
-                    <div className="mx-auto flex items-center justify-center h-24 w-24 rounded-full bg-indigo-100">
+                  <div className="p-6 text-center flex-1 flex flex-col items-center">
+                    <div className="mx-auto flex items-center justify-center h-20 w-20 rounded-2xl bg-indigo-50 group-hover:bg-indigo-100 transition-colors duration-300 mb-4">
                       {tool.icon}
                     </div>
-                    <h3 className="mt-4 text-lg font-medium text-gray-900">{tool.name}</h3>
-                    <p className="mt-2 text-sm text-gray-500">{tool.description}</p>
+                    <h3 className="text-lg font-semibold text-gray-900 group-hover:text-indigo-600 transition-colors duration-300">
+                      {tool.name}
+                    </h3>
+                    <p className="mt-2 text-sm text-gray-600">
+                      {tool.description}
+                    </p>
                   </div>
                 </Link>
               ))}
