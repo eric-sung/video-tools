@@ -79,6 +79,72 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Implementation & Security Section */}
+        <div className="bg-white py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                How Our Tools Work
+              </h2>
+              <p className="mt-3 max-w-2xl mx-auto text-base text-gray-500 sm:mt-4">
+                Learn about the technology and security measures behind our tools
+              </p>
+            </div>
+
+            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="bg-gray-50 p-6 rounded-xl">
+                <h3 className="text-lg font-semibold text-indigo-600 mb-3">Video Compression</h3>
+                <p className="text-gray-600 mb-3">
+                  Our video compressor uses WebAssembly (WASM) to process videos directly in your browser. This means:
+                </p>
+                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                  <li>No server processing - your videos never leave your device</li>
+                  <li>Fast performance with near-native speed</li>
+                  <li>Support for multiple video formats</li>
+                </ul>
+              </div>
+
+              <div className="bg-gray-50 p-6 rounded-xl">
+                <h3 className="text-lg font-semibold text-indigo-600 mb-3">Video & Stream Player</h3>
+                <p className="text-gray-600 mb-3">
+                  Our player is built with HTML5 Video and Media Source Extensions (MSE):
+                </p>
+                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                  <li>Plays most video formats including MP4, WebM, and HLS</li>
+                  <li>Adaptive bitrate streaming for smooth playback</li>
+                  <li>No tracking or analytics on your video content</li>
+                </ul>
+              </div>
+
+              <div className="bg-gray-50 p-6 rounded-xl">
+                <h3 className="text-lg font-semibold text-indigo-600 mb-3">Webcam & Microphone</h3>
+                <p className="text-gray-600 mb-3">
+                  Our device testing tools are completely private:
+                </p>
+                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                  <li>Runs entirely in your browser</li>
+                  <li>No recording or storage of your media</li>
+                  <li>Explicit permission required for device access</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="mt-12 bg-indigo-50 p-6 rounded-xl">
+              <h3 className="text-lg font-semibold text-indigo-700 mb-3">Security & Privacy First</h3>
+              <div className="grid gap-6 md:grid-cols-2">
+                <div>
+                  <h4 className="font-medium text-gray-900 mb-2">Data Processing</h4>
+                  <p className="text-gray-600">All processing happens directly in your browser. We don't store, process, or transmit your media files to our servers.</p>
+                </div>
+                <div>
+                  <h4 className="font-medium text-gray-900 mb-2">Encryption</h4>
+                  <p className="text-gray-600">Our site uses HTTPS to ensure all communications are encrypted and secure.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* FAQ Section */}
         <div className="bg-gray-50 py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
