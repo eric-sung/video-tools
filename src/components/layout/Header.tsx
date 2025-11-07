@@ -1,19 +1,24 @@
-'use client';
-
 import Link from 'next/link';
+import Image from 'next/image';
 
-const Navbar = () => {
+export function Header() {
   return (
-    <nav className="bg-white shadow-sm">
+    <header className="bg-white shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16">
-          <div className="flex">
-            <div className="flex-shrink-0 flex items-center">
-              <Link href="/" className="text-xl font-bold text-indigo-600">
-                Video Tools
-              </Link>
-            </div>
-            <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
+          <div className="flex-shrink-0 flex items-center">
+            <Link href="/" className="flex items-center space-x-2">
+              <Image 
+                src="/images/logo.svg" 
+                alt="Video Tools Logo" 
+                width={24} 
+                height={24} 
+                className="text-indigo-600"
+              />
+              <span className="text-xl font-bold text-indigo-600">Video Tools</span>
+            </Link>
+          </div>
+          <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
               <Link 
                 href="/" 
                 className="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium"
@@ -44,12 +49,9 @@ const Navbar = () => {
               >
                 Mic Test
               </Link>
-            </div>
           </div>
         </div>
       </div>
-    </nav>
+    </header>
   );
-};
-
-export default Navbar;
+}
