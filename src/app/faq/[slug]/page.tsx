@@ -249,11 +249,11 @@ export default async function FAQDetailPage({ params }: { params: { slug: string
   // In Next.js 13+ with App Router, we can directly use params
   const { slug } = await params;
   
-  console.log('Slug from params:', slug);
-  console.log('Available FAQ IDs:', faqs.map(faq => faq.id));
+  // console.log('Slug from params:', slug);
+  // console.log('Available FAQ IDs:', faqs.map(faq => faq.id));
   
   const faq = faqs.find(item => item.id === slug);
-  console.log('Found FAQ:', faq);
+  // console.log('Found FAQ:', faq);
   
   if (!faq) {
     notFound();
