@@ -34,9 +34,9 @@ export const metadata: Metadata = {
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
       { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
     ],
-    shortcut: ['/image/logo.svg'],
+    shortcut: ['/images/logo.svg'],
     apple: [
-      { url: '/image/logo.svg', sizes: '180x180', type: 'image/svg+xml' },
+      { url: '/images/logo.svg', sizes: '180x180', type: 'image/svg+xml' },
     ],
   },
   robots: {

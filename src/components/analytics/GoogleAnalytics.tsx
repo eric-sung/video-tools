@@ -1,13 +1,13 @@
 'use client';
 
 import Script from 'next/script';
-import { usePathname, useSearchParams } from 'next/navigation';
+import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 import { GA_TRACKING_ID, GA_ENABLED } from '@/config/google';
 
-// Track page views
+// https://developers.google.com/analytics/devguides/collection/gtagjs/pages
 const pageview = (url: string) => {
-  if (window.gtag) {
+  if (typeof window !== 'undefined' && window.gtag) {
     window.gtag('config', GA_TRACKING_ID, {
       page_path: url,
     });
@@ -16,14 +16,14 @@ const pageview = (url: string) => {
 
 export default function GoogleAnalytics() {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   useEffect(() => {
-    if (!GA_ENABLED) return;
+    if (!GA_ENABLED || typeof window === 'undefined') return;
     
-    const url = pathname + (searchParams?.toString() ? `?${searchParams.toString()}` : '');
+    // Use the full URL from the browser
+    const url = window.location.pathname + window.location.search;
     pageview(url);
-  }, [pathname, searchParams]);
+  }, [pathname]);
 
   if (!GA_ENABLED) {
     return null;
