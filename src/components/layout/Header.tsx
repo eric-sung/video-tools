@@ -20,6 +20,7 @@ export function Header() {
     { name: 'Home', path: '/' },
     { name: 'Video Compressor', path: '/compressor' },
     { name: 'Video Player', path: '/player' },
+    { name: 'Stream Player', path: '/stream-player' },
     { name: 'Webcam Test', path: '/webcam' },
     { name: 'Mic Test', path: '/mic-test' },
   ];
