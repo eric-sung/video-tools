@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://yourdomain.com';
+const baseUrl = 'https://videotool.info';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

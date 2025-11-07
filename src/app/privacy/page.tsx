@@ -68,7 +68,7 @@ export default function PrivacyPage() {
 
               <h2 className="text-2xl font-bold text-gray-900 mt-8">6. Contact Us</h2>
               <p>
-                If you have any questions about this Privacy Policy, please contact us at <a href="mailto:privacy@videotools.example.com" className="text-indigo-600 hover:text-indigo-500">privacy@videotools.example.com</a>.
+                If you have any questions about this Privacy Policy, please contact us at <a href="mailto:privacy@videotool.info" className="text-indigo-600 hover:text-indigo-500">privacy@videotool.info</a>.
               </p>
             </div>
           </div>

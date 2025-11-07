@@ -66,7 +66,7 @@ export default function ContactPage() {
               <div className="mt-8 space-y-4">
                 <div>
                   <h3 className="text-lg font-medium text-gray-900">Email</h3>
-                  <p className="text-indigo-600">support@videotools.example.com</p>
+                  <p className="text-indigo-600">support@videotool.info</p>
                 </div>
                 <div>
                   <h3 className="text-lg font-medium text-gray-900">Business Hours</h3>

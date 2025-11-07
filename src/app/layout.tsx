@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Video Tools - Your All-in-One Video Solution',
     description: 'Free online video tools for compression, playback, and analysis',
-    url: 'https://yourdomain.com',
+    url: 'https://videotool.info',
     siteName: 'Video Tools',
     images: [
       {

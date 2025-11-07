@@ -234,7 +234,7 @@ const faqs = [
         
         <h3>Support Options</h3>
         <ul>
-          <li><strong>Email:</strong> support@videotools.example.com</li>
+          <li><strong>Email:</strong> support@videotool.info</li>
           <li><strong>Contact Form:</strong> <Link href="/contact" className="text-indigo-600 hover:underline">Visit our Contact Page</Link></li>
         </ul>
         
