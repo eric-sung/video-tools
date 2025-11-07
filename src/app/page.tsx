@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { FaCompress, FaPlay, FaVideo, FaMicrophone } from 'react-icons/fa';
+import { FaCompress, FaPlay, FaVideo, FaMicrophone, FaBroadcastTower } from 'react-icons/fa';
 import ClientLayout from './client-layout';
 
 export default function Home() {
@@ -15,6 +15,12 @@ export default function Home() {
       description: 'Play your videos online with our advanced video player',
       icon: <FaPlay className="h-12 w-12 text-indigo-600" />,
       href: '/player',
+    },
+    {
+      name: 'Stream Player',
+      description: 'Play live streams and online videos with support for various formats',
+      icon: <FaBroadcastTower className="h-12 w-12 text-indigo-600" />,
+      href: '/stream-player',
     },
     {
       name: 'Webcam Test',
