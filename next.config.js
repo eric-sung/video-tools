@@ -1,16 +1,36 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: true,
-  swcMinify: true,
+  // Enable Turbopack (experimental in Next.js 13+)
+  experimental: {
+    appDir: true,
+    serverActions: true,
+    // Enable Turbopack
+    turbotrace: {
+      contextDirectory: __dirname,
+      processCwd: process.cwd(),
+    },
+  },
+  
+  // Development server configuration
+  devIndicators: {
+    buildActivity: true,
+    buildActivityPosition: 'bottom-right',
+  },
+  
+  // Linting and type checking
   eslint: {
     ignoreDuringBuilds: true, // 忽略 eslint 检查
   },
   typescript: {
     ignoreBuildErrors: true, // 忽略 TypeScript 检查
   },
+  
+  // Image optimization
   images: {
     domains: [],
     formats: ['image/avif', 'image/webp'],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
   // Enable static HTML export if needed
   // output: 'export',
